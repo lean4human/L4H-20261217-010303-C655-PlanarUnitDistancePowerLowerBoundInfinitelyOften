@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010303-C655-PlanarUnitDistancePowerLowerBoundInfinitelyOften",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "e3ef6b36c38f37812ac2f672672a9ff12a5ba649152471c7f35303e2b4d8ebe5",
+      "source": {
+        "revision": "08e5cddee0d6ce56fd4fdf880572eb840770fcb4",
+        "path": "README.md",
+        "sha256": "72bcd0bcf20a0df7f397f1035bc53430ad09282d60bc5eaccba8ff9e106482aa",
+        "authors": [
+          "OpenAI"
+        ],
+        "locator": "Section 1, Theorem 1.1 on PDF p. 2, arbitrarily large positive sizes",
+        "prior_credit": "OpenAI credits Lijie Chen, an internal OpenAI model, Mark Sellke and Mehtaab Sawhney. Sawin later gave an explicit exponent with an absolute factor."
+      },
+      "reading": {
+        "en": {
+          "statement": "There is an absolute constant $\\delta>0$ such that $f_2(n)\\ge n^{1+\\delta}$ for infinitely many positive integers $n$.",
+          "title": "A power improvement for planar unit distances at infinitely many sizes",
+          "value": "The target records the power separation along an unbounded set of sizes."
+        },
+        "zh": {
+          "statement": "存在绝对常数 $\\delta>0$，使得对无穷多个正整数 $n$，都有 $f_2(n)\\ge n^{1+\\delta}$。",
+          "title": "平面单位距离数在无穷多个点数上的幂次改进下界",
+          "value": "目标刻画在无界点数集合上超出经典下界的幂次增长。"
+        }
+      }
+    }
+  }
 }
